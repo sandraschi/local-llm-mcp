@@ -93,6 +93,7 @@ def register_all_tools(mcp):
         ("portmanteau_lmstudio", "register_llm_lmstudio_tools"),
         ("portmanteau_vllm", "register_llm_vllm_tools"),
         ("portmanteau_huggingface", "register_llm_huggingface_tools"),
+        ("portmanteau_model_swarm", "register_llm_model_swarm_tools"),
         ("portmanteau_google_cloud", "register_llm_google_cloud_tools"),
         ("portmanteau_gpu", "register_llm_gpu_tools"),
         ("portmanteau_engine", "register_llm_engine_tools"),
