@@ -1,7 +1,7 @@
 # llm-mcp — Agent Guide
 
 ## Overview
-ðŸ”¥ Production-ready FastMCP 3.1.0 server for managing local and cloud LLMs with vLLM 1.0 integration and Claude Desktop compatibility
+🔥 Production-ready FastMCP 3.1.0 server for managing local and cloud LLMs with vLLM 1.0 integration and Claude Desktop compatibility
 
 ## Entry Points
 - `uv run llm-mcp` → `llm_mcp.main:cli`

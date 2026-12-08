@@ -69,12 +69,12 @@ llm-mcp.MCPB (ZIP file)
 
 
 
-â”œâ”€â”€ manifest.json      # Generated manifest file
-â”œâ”€â”€ server/           # Server files
-â”‚   â”œâ”€â”€ main.py       # Main server entry point
-â”‚   â””â”€â”€ ...           # Other server files
-â”œâ”€â”€ requirements.txt  # Python dependencies
-â””â”€â”€ icon.png         # Optional: Extension icon (128x128 recommended)
+├── manifest.json      # Generated manifest file
+├── server/           # Server files
+│   ├── main.py       # Main server entry point
+│   └── ...           # Other server files
+├── requirements.txt  # Python dependencies
+└── icon.png         # Optional: Extension icon (128x128 recommended)
 
 ```
 
@@ -223,4 +223,3 @@ $11. **Connection Problems**:
 
 
 - [Example MCP Servers](https://github.com/anthropics/MCPB/tree/main/examples)
-
